@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="camera-gap-binarization.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Gap-Detection-Project&amp;view=doc&amp;file=docs%2Flatest%2Fcamera-gap-binarization.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="camera-gap-binarization.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Gap-Detection-Project&amp;view=doc&amp;file=docs%2Flatest%2Fcamera-gap-binarization.md">웹에서 보기 ↗</a></p>
+<p><a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-제조용-갭-검출의-신뢰성-향상을-위한-이미지-이진화-및-필터-최적화-연구"></a>
@@ -30,8 +29,6 @@
 
 <a id="-이-자료를-읽는-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 이 자료를 읽는 순서
 
 1.
@@ -42,8 +39,6 @@
 4. 영상 품질 지표와 실제 측정 신뢰성·처리시간이 같은 지표가 아님을 구분해 결과를 읽습니다.
 
 <a id="-연결된-내용"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 연결된 내용
 
@@ -56,10 +51,7 @@
 | <a id="layout18-table-1-row-5"></a> 갭 측정 | ROI의 6개 샘플 라인과 1D 투영을 이용해 길이를 산출합니다. |
 | <a id="layout18-table-1-row-6"></a> 평가 지표 | 평균·표준편차·누락률·이상치율과 PSNR·SSIM·처리시간을 구분합니다. |
 
-
 <a id="-해석-범위"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 해석 범위
 
@@ -78,7 +70,6 @@ PSNR·SSIM이 높아도 갭 경계를 더 안정적으로 찾는지는 측정 �
 | :---: | ---: | :--- |
 | <a id="layout18-table-2-row-1"></a> [작성·게재 상태](../%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md) | 800724 | `04b85094c289c84aac59a90345127cf738f5903eb975b07b2959efb9c2eb175f` |
 | <a id="layout18-table-2-row-2"></a> [작성·게재 상태](../%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md) | 9341032 | `15a861e0c2e32f065966cf7524dd5933b86aab2fd62ec0781017aeb2df44e3c5` |
-
 
 </details>
 

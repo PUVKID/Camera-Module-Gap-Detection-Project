@@ -1,11 +1,10 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="camera-module-gap-project"></a>
-<h1 align="center" id="project-title">Camera Module Gap Project</h1>
-<p align="center">영상을 정렬하고 영역별 필터로 틈의 위치와 길이를 측정합니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Gap-Detection-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Camera Module Gap Project</h1>
+<p>영상을 정렬하고 영역별 필터로 틈의 위치와 길이를 측정합니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Gap-Detection-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="카메라-모듈-갭-검출"></a>
@@ -13,9 +12,6 @@
 <a name="gap-detection-for-compact-camera-modules-based-on-dynamic-roi-alignment-and-optimized-image-binarization"></a>
 
 <a id="-camera-module-gap-project"></a>
-
-
-
 
 영상 정렬과 영역별 필터로 카메라 모듈의 틈 위치와 길이를 측정하는 연구입니다.
 
@@ -50,8 +46,6 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 <a id="-연구-핵심"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 요약
 
 정렬·전처리·이진화와 ROI 측정으로 카메라 모듈 갭을 비교하는 원고입니다.
@@ -71,7 +65,6 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 </div>
 
-
 **연구 원본 그림** — 별도로 보관한 원본의 처리 흐름도: 정렬·전처리·이진화·ROI 기반 갭 측정 과정입니다.
 
 [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
@@ -79,8 +72,6 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -95,8 +86,6 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 논문과 최신 자료
 
 | 자료 | 원문 파일 |
@@ -109,8 +98,6 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 전체 차수
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
@@ -120,10 +107,7 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 | **[사진 포함 최종 · HWPX 단계](docs/revisions/illustrated.md)** | <a id="layout18-table-4-row-3-field-1"></a>사진·본문·소속·사사를 포함한 최종 HWPX와 같은 판의 12쪽 PDF를 정리한 단계입니다.<br>두 원고는 로컬에 보존하며, 공개 안내에서는 연구 설명과 작성·게재 상태를 확인합니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/illustrated.diff) |
 | **[이진화 연구노트·외부 참고논문](docs/revisions/references.md)** | <a id="layout18-table-4-row-4-field-1"></a>84 쪽 Binarization 연구노트는 임계값·필터·ROI·프로젝션 관련 개념과 Python 예시를 모은 자료입니다. 21 쪽 Electronics 논문은 외부 저자의 연구 참고 문헌입니다. | [폴더](%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)<br>[전체 비교](docs/revision-diffs/references-%EC%97%B4%EB%9E%8C.md) |
 
-
 <a id="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 연구 방법
 
@@ -150,8 +134,6 @@ E --> F[갭·누락·이상치·화질·시간 비교]
 <a name="structure"></a>
 <a id="-저장소-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 저장소 구성
 
 ```text
@@ -166,11 +148,9 @@ E --> F[갭·누락·이상치·화질·시간 비교]
 
 <a id="-갭-측정과-필터-비교"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 갭 측정과 필터 비교
 
-**원고는 ROI별 6개 샘플 X 좌표, 최소 5 픽셀의 검정 그룹, 5 픽셀 이하 간격의 그룹 병합 규칙을 설명합니다.**
+원고는 ROI별 6개 샘플 X 좌표, 최소 5 픽셀의 검정 그룹, 5 픽셀 이하 간격의 그룹 병합 규칙을 설명합니다.
 
 상단에는 Anisotropic 필터와 임계값 100, 하단에는 Wiener 필터와 임계값 130을 적용하는 예도 제시합니다.
 
@@ -185,8 +165,6 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 <a name="quick-start"></a>
 <a id="-원고-읽기"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 원고 읽기
 
 1.
@@ -200,11 +178,9 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 <a name="data"></a>
 <a id="-자료-구성과-결과-해석"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 자료 구성과 결과 해석
 
-**로컬 보존 PDF·HWPX 원고에는 제조 부품 영상, 이진화 결과, 처리 흐름도와 연구 도표가 있습니다.**
+로컬 보존 PDF·HWPX 원고에는 제조 부품 영상, 이진화 결과, 처리 흐름도와 연구 도표가 있습니다.
 
 미게재 원고 본문과 편집 원본은 공개하지 않으며 제조 원데이터도 별도로 관리합니다.
 
@@ -224,8 +200,6 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 
 <a id="-문제-해결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 문제 해결
 
 | 상황 | 확인할 내용 |
@@ -235,8 +209,6 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 | **처리시간 단위가 혼동됩니다.** | 일부 그래프 축 숫자와 본문의 초 단위가 달라 원고의 위치를 함께 확인해야 합니다. |
 
 <a id="-현재-첨부-문서"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최신 문서와 변경 이력
 
@@ -255,8 +227,6 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 차수별 방법과 조건
 
@@ -319,7 +289,6 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 | <a id="layout18-table-11-row-5"></a> 갭 측정 | ROI의 6개 샘플 라인과 1D 투영을 이용해 길이를 산출합니다. |
 | <a id="layout18-table-11-row-6"></a> 평가 지표 | 평균·표준편차·누락률·이상치율과 PSNR·SSIM·처리시간을 구분합니다. |
 
-
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
 | **자료** | 해당 원고 단계의 연구 설명과 작성·게재 상태. 원고 PDF·편집 원본은 로컬 보존·비공개 |
@@ -359,7 +328,6 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 | <a id="layout18-table-14-row-5"></a> 갭 측정 | ROI의 6개 샘플 라인과 1D 투영을 이용해 길이를 산출합니다. |
 | <a id="layout18-table-14-row-6"></a> 평가 지표 | 평균·표준편차·누락률·이상치율과 PSNR·SSIM·처리시간을 구분합니다. |
 
-
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |
 | **자료** | 해당 원고 단계의 연구 설명과 작성·게재 상태. 원고 PDF·편집 원본은 로컬 보존·비공개 |
@@ -398,7 +366,6 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 | <a id="layout18-table-17-row-2"></a> 필터와 ROI | 공간·주파수·BM3D 등 필터와 ROI 내 흰 픽셀의 1D 투영 예시를 읽습니다. |
 | <a id="layout18-table-17-row-3"></a> 외부 연구 | 스마트폰 소형 모듈의 구조 결함을 실시간·노이즈 강건 방식으로 분류한 비지도 연구를 참고합니다. |
 | <a id="layout18-table-17-row-4"></a> 출처 보존 | 외부 논문의 DOI10.3390/electronics14173455와 CC BY4.0·원 저자 표기를 유지합니다. |
-
 
 | 입력·실행 조건 | 내용 |
 | :---: | :--- |

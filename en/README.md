@@ -1,11 +1,10 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="camera-module-gap-project"></a>
-<h1 align="center" id="project-title">Camera Module Gap Project</h1>
-<p align="center">Align images and measure gaps using region-specific filters.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Gap-Detection-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Camera Module Gap Project</h1>
+<p>Align images and measure gaps using region-specific filters.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Camera-Module-Gap-Detection-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="카메라-모듈-갭-검출"></a>
@@ -13,9 +12,6 @@
 <a name="gap-detection-for-compact-camera-modules-based-on-dynamic-roi-alignment-and-optimized-image-binarization"></a>
 
 <a id="-camera-module-gap-project"></a>
-
-
-
 
 This study measures the location and length of gaps in camera modules using image alignment and region-specific filters.
 
@@ -50,8 +46,6 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 <a id="-연구-핵심"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Research overview
 
 The manuscript compares camera-module gaps through alignment, preprocessing, binarization, and ROI measurement.
@@ -71,7 +65,6 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 
 </div>
 
-
 **Original research diagram** — The separately preserved original processing-flow diagram: alignment, preprocessing, binarization, and ROI-based gap measurement.
 
 [Writing and publication status (Korean source)](../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
@@ -79,8 +72,6 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Input, processing, and output
 
@@ -95,8 +86,6 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Paper and current materials
 
 | Material | Original source |
@@ -109,8 +98,6 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## All revisions
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
@@ -120,10 +107,7 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 | [Illustrated final · HWPX stage (Korean source)](../docs/revisions/illustrated.md) | <a id="layout18-table-4-row-3-field-1"></a>This stage organizes the final HWPX, including images, text, affiliations, and acknowledgments, and its corresponding 12-page PDF.<br>Both manuscripts remain local; the public guide provides the research description and writing/publication status. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/illustrated.diff) |
 | [Binarization notes and external reference (Korean source)](../docs/revisions/references.md) | <a id="layout18-table-4-row-4-field-1"></a>The 84-page Binarization notes collect concepts and Python examples for thresholds, filters, ROI, and projection. The 21-page Electronics paper is a research reference by external authors. | [Folder](../%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)<br>[Full comparison (Korean source)](../docs/revision-diffs/references-%EC%97%B4%EB%9E%8C.md) |
 
-
 <a id="-프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Research method
 
@@ -150,8 +134,6 @@ E --> F[Compare gaps, misses, outliers, quality, and time]
 <a name="structure"></a>
 <a id="-저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
 ```text
@@ -165,8 +147,6 @@ E --> F[Compare gaps, misses, outliers, quality, and time]
 - [Writing and publication status (Korean source)](../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
 <a id="-갭-측정과-필터-비교"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Gap measurement and filter comparison
 
@@ -189,8 +169,6 @@ Learning-based denoisers are described both as comparison targets and as future 
 <a name="quick-start"></a>
 <a id="-원고-읽기"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Reading the research description
 
 1.
@@ -205,8 +183,6 @@ The unpublished manuscript body and editable originals are retained locally and 
 
 <a name="data"></a>
 <a id="-자료-구성과-결과-해석"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Materials and interpretation
 
@@ -232,8 +208,6 @@ The 0.1266 s/image value is filter-processing time. Full production-line latency
 
 <a id="-문제-해결"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Questions and checks
 
 | Situation | What to check |
@@ -244,11 +218,9 @@ The 0.1266 s/image value is filter-processing time. Full production-line latency
 
 <a id="-현재-첨부-문서"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Current documents and change history
 
-**This compares the current public guide with the previous public version.**
+This compares the current public guide with the previous public version.
 
 The all-revisions table covers changes between manuscript stages; unpublished manuscript bodies and editable originals remain local.
 
@@ -263,8 +235,6 @@ The all-revisions table covers changes between manuscript stages; unpublished ma
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Methods and conditions by revision
 
@@ -331,7 +301,6 @@ This stage retains the initial design while revising acknowledgments and support
 | <a id="layout18-table-11-row-5"></a> Gap measurement | Calculate lengths using 6 sample lines in the ROI and 1D projection. |
 | <a id="layout18-table-11-row-6"></a> Evaluation metrics | Distinguish mean, standard deviation, missing-detection rate, and outlier rate from PSNR, SSIM, and processing time. |
 
-
 | Input or condition | Description |
 | :--- | :--- |
 | **Material** | Research description and writing/publication status for this manuscript stage.<br>Manuscript PDFs and editable originals remain local and private. |
@@ -377,7 +346,6 @@ Both manuscripts remain local; the public guide provides the research descriptio
 | <a id="layout18-table-14-row-5"></a> Gap measurement | Calculate lengths using 6 sample lines in the ROI and 1D projection. |
 | <a id="layout18-table-14-row-6"></a> Evaluation metrics | Distinguish mean, standard deviation, missing-detection rate, and outlier rate from PSNR, SSIM, and processing time. |
 
-
 | Input or condition | Description |
 | :--- | :--- |
 | **Material** | Research description and writing/publication status for this manuscript stage.<br>Manuscript PDFs and editable originals remain local and private. |
@@ -420,7 +388,6 @@ The 21-page Electronics paper is a research reference by external authors.
 | <a id="layout18-table-17-row-2"></a> Filters and ROI | Read examples of spatial/frequency-domain/BM3D filters and 1D projection of white pixels within an ROI. |
 | <a id="layout18-table-17-row-3"></a> External research | Reference an unsupervised study of real-time, noise-robust structural-defect classification for compact smartphone modules. |
 | <a id="layout18-table-17-row-4"></a> Attribution | Retain DOI10.3390/electronics14173455, CC BY4.0, and original author credits. |
-
 
 | Input or condition | Description |
 | :--- | :--- |

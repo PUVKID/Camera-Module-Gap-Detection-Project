@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="initial.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Gap-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Finitial.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="initial.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Camera-Module-Gap-Detection-Project&amp;view=doc&amp;file=docs%2Frevisions%2Finitial.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="-초기-원고--이진화와-갭-측정의-연결"></a>
@@ -15,8 +14,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -45,15 +42,12 @@
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -69,7 +63,7 @@
 
 ### LEVEL 2 · 부품 정렬에서 갭 길이까지
 
-**정렬은 좌표를 맞추고 필터는 밝기·잡음을 다듬으며 이진화는 갭 경계를 구분합니다.**
+정렬은 좌표를 맞추고 필터는 밝기·잡음을 다듬으며 이진화는 갭 경계를 구분합니다.
 
 ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마다 해결하는 문제가 달라** 필터 하나의 시각적 효과만으로 전체 측정을 판단하지 않습니다.
 
@@ -82,15 +76,12 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -106,7 +97,7 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 ### LEVEL 3 · 부품 정렬에서 갭 길이까지
 
-**원고 그림에서 두 키포인트와 ROI를 먼저 찾고 각 샘플 좌표가 어느 경계를 통과하는지 확인하세요.**
+원고 그림에서 두 키포인트와 ROI를 먼저 찾고 각 샘플 좌표가 어느 경계를 통과하는지 확인하세요.
 
 전처리·이진화 조건을 유지한 상태에서 갭 길이·누락·이상치를 함께 비교합니다. 제조 원영상·실행 가중치·장비 설정은 별도로 필요합니다.
 
@@ -119,15 +110,12 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -143,7 +131,7 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 ### LEVEL 4 · 부품 정렬에서 갭 길이까지
 
-**정렬 오차는 ROI 좌표와 샘플 위치로 전파되고 필터 변경은 이진화 경계에 영향을 줍니다.**
+정렬 오차는 ROI 좌표와 샘플 위치로 전파되고 필터 변경은 이진화 경계에 영향을 줍니다.
 
 따라서 정렬, 필터, 임계값, 1D 측정을 분리해 분석합니다. 각 ROI의 구조를 전체 사진의 단일 평균으로 대체하면 국부 실패를 놓칠 수 있습니다.
 
@@ -156,7 +144,6 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 [동일 수준 프로젝트 안내](../%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
 
-
 </details>
 
 <details>
@@ -164,15 +151,13 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 <a id="semantic-alignment-level-5"></a>
 
 ### LEVEL 5 · 부품 정렬에서 갭 길이까지
 
-**키포인트 기반 기하 보정 이후 ROI별 표본 좌표·투영·연속 픽셀 규칙을 평가 단위로 유지합니다.**
+키포인트 기반 기하 보정 이후 ROI별 표본 좌표·투영·연속 픽셀 규칙을 평가 단위로 유지합니다.
 
 반사와 국부 밝기 변화에 따른 경계 이동을 화질 지표만으로 검증할 수 없으며, 원고 설계와 공개 실행 패키지의 존재는 구분해야 합니다.
 
@@ -197,8 +182,6 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
 이 연구는 이진화 영상 자체의 모양뿐 아니라 ROI에서 얻는 갭 길이의 안정성을 비교합니다.
@@ -208,8 +191,6 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 <a name="features"></a>
 
 <a id="-주요-기능과-처리-방식"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 방법과 구현
 
@@ -226,8 +207,6 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 <a id="-입력--처리--출력"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 입력 | 처리 | 출력 |
@@ -240,8 +219,6 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 <a id="-파일과-핵심-처리"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 파일별 역할
 
 | 파일 | 이용 방법 |
@@ -252,8 +229,6 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -268,8 +243,6 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 <a id="-읽고-활용하는-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 원고 읽기
 
 1.
@@ -283,8 +256,6 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 <a id="-결과를-읽는-방법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 결과와 해석
 
 **갭 평균만으로 조건을 고르지 않고 표준 편차·누락률·이상치율을 함께 읽습니다.**
@@ -297,8 +268,6 @@ PSNR·SSIM이 높아도 갭 경계를 더 안정적으로 찾는지는 측정 �
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
@@ -310,8 +279,6 @@ PSNR·SSIM이 높아도 갭 경계를 더 안정적으로 찾는지는 측정 �
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 단계와 비교
 
@@ -331,7 +298,6 @@ PSNR·SSIM이 높아도 갭 경계를 더 안정적으로 찾는지는 측정 �
 | <a id="layout18-table-27-row-1"></a> `원고단계/초기/원고.pdf` | .pdf | 695829 | `e856530a916e91762043b6cc640890aedc34cd5dde129453b8362312bff2d90a` |
 | <a id="layout18-table-27-row-2"></a> [작성·게재 상태](../%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md) | .hwp | 2617344 | `e8cd7aa91675f015add1358881b62d0626483fbf9fa0c12903a7c0ac3649e4d4` |
 
-
 </details>
 
 ---
@@ -339,4 +305,3 @@ PSNR·SSIM이 높아도 갭 경계를 더 안정적으로 찾는지는 측정 �
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../%EB%85%BC%EB%AC%B8) · [최종 원고 · HWP/PDF 단계](final.md)
 
 </details>
-
