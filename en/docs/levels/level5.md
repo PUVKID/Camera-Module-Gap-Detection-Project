@@ -6,6 +6,11 @@
 
 # Camera Module Gap Detection · Level 5 — Expert
 
-Test repeatability by region and orientation. Keep pixel distances distinct from physical measurements unless calibration is available.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Test repeatability by region and orientation.**
+
+Keep pixel distances distinct from physical measurements unless calibration is available.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)

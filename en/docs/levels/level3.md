@@ -6,6 +6,11 @@
 
 # Camera Module Gap Detection · Level 3 — Practitioner
 
-Check the aligned image first. Inspect the region of interest and the two endpoints before accepting a distance.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Check the aligned image first.**
+
+Inspect the region of interest and the two endpoints before accepting a distance.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
