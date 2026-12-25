@@ -8,6 +8,15 @@
 
 # Camera Module Gap Detection · Level 3 — Practitioner
 
+## Compare results from the same manuscript stage
+
+1. Identify the stage and figure or table that reported the value. The illustrated PDF and editable HWPX are one manuscript stage.
+2. Follow the alignment, filtering, binarization and projection figures in order.
+3. Record the region and sample positions, then separate the length from missing measurements or outliers.
+4. If you compare times, retain the manuscript's timing unit and scope. A filter time is different from the latency of an entire inspection line.
+
+The linked guide records differences between figures and text where the manuscript is inconsistent.
+
 **Check the aligned image first.**
 
 Inspect the region of interest and the two endpoints before accepting a distance.

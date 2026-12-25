@@ -8,6 +8,17 @@
 
 # Camera Module Gap Detection · Level 4 — Advanced
 
+## Separate image quality from measurement quality
+
+| Question | Relevant evidence |
+| --- | --- |
+| Did the filtered image stay similar to the comparison image? | PSNR and SSIM describe image quality or similarity. |
+| Is the gap length stable? | Compare variation, missing measurements and outliers in the measured regions. |
+| Can a different filter change the length? | A changed boundary after binarization can shift the sampled edge. |
+| Can a registration change affect the result? | Misalignment changes where regions and sampling positions fall. |
+
+The initial batch uses an empirical 5-pixel criterion. An environment-adaptive criterion and end-to-end production timing are outside that reported test.
+
 **Vary alignment and filtering separately.**
 
 A small rotation can move an edge outside a narrow search region.

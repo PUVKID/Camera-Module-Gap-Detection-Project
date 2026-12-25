@@ -8,6 +8,16 @@
 
 # Camera Module Gap Detection · Level 1 — Beginner
 
+## Start with the gap you want to measure
+
+The image contains a narrow space between module parts. Alignment locates the corresponding part of each image before the method looks for the two gap edges. The recorded result is a length in pixels or a missing measurement when the boundaries cannot be located.
+
+| Finding | How to read it |
+| --- | --- |
+| A length in pixels | An image measurement for the sampled region. |
+| A missing measurement | The method did not return a usable length. It is not a zero-length gap. |
+| The 5-pixel criterion | An empirical setting used in the initial batch. It does not establish a production tolerance. |
+
 The task is to measure the gap between parts of a camera module in an image.
 
 <div align="center">

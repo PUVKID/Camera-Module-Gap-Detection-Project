@@ -8,6 +8,17 @@
 
 # Camera Module Gap Detection · Level 2 — Explorer
 
+## Follow the measurement stages
+
+| Stage | Role |
+| --- | --- |
+| Detect two keypoints and align | Put corresponding parts of the module in a consistent position. |
+| Filter and binarize | Prepare each region of interest for boundary detection. |
+| Project and sample | Use one-dimensional projection and sample positions to estimate the gap. |
+| Collect outcomes | Distinguish measured lengths, missing measurements, outliers and variation. |
+
+The illustrated stage describes six regions of interest and six X positions per region. Check the region and sample location before comparing two readings.
+
 Alignment puts the module in a common orientation.
 
 Local filters then make the edges of each gap easier to locate.

@@ -8,6 +8,12 @@
 
 # Camera Module Gap Detection · Level 5 — Expert
 
+## Preserve discrepancies when citing the results
+
+The illustrated manuscript describes 546 images in one place and about 1,000 in another. Its Fast Global Smoother speed descriptions differ, and some plotted and textual missing rates or timing units disagree. Record the exact source location and unit instead of combining these as a single result.
+
+Describe pixel results as pixel results unless a calibration and its scope are documented. Separate filter-processing time, repeatability by region and orientation, and production-line evidence. The public record documents the manuscript stages without supplying a reproducible factory dataset.
+
 Test repeatability by region and orientation.
 
 Keep pixel distances distinct from physical measurements unless calibration is available.
