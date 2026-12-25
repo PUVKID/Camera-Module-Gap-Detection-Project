@@ -13,3 +13,10 @@ Test repeatability by region and orientation.
 Keep pixel distances distinct from physical measurements unless calibration is available.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+## Manuscript materials at this level
+
+- [Initial manuscript · Binarization and gap measurement](../revisions/initial.md#user-content-reading-level-5)
+- [Final HWP/PDF stage · Editorial changes](../revisions/final.md#user-content-reading-level-5)
+- [Illustrated final · Measurement results and discrepancies](../revisions/illustrated.md#user-content-reading-level-5)
+- [References · Binarization notes and an external study](../revisions/references.md#user-content-reading-level-5)

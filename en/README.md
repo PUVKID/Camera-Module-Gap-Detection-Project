@@ -104,7 +104,7 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 | **Binarization, filter, and ROI research notes** | [Download PDF](../%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/Binarization_%EC%97%B0%EA%B5%AC%EB%85%B8%ED%8A%B8.pdf) |
 | **External reference paper · Electronics** | [Download PDF](../%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/electronics-14-03455.pdf) |
 
-[Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md)
+[Material descriptions (Korean source)](../docs/PAPERS.md) · [Manuscript stages and change history (Korean)](../docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
 
@@ -112,10 +112,10 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
-| [Initial manuscript · Unnumbered original (Korean source)](../docs/revisions/initial.md) | The initial manuscript connects filter/binarization quality with dynamic ROI alignment and gap-length measurement. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/initial.diff) |
-| [Final manuscript · HWP/PDF stage (Korean source)](../docs/revisions/final.md) | This stage retains the initial design while revising acknowledgments and support statements in the final HWP. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/final.diff) |
-| [Illustrated final · HWPX stage (Korean source)](../docs/revisions/illustrated.md) | <a id="layout18-table-4-row-3-field-1"></a>This stage organizes the final HWPX, including images, text, affiliations, and acknowledgments, and its corresponding 12-page PDF.<br>Both manuscripts remain local; the public guide provides the research description and writing/publication status. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/illustrated.diff) |
-| [Binarization notes and external reference (Korean source)](../docs/revisions/references.md) | <a id="layout18-table-4-row-4-field-1"></a>The 84-page Binarization notes collect concepts and Python examples for thresholds, filters, ROI, and projection. The 21-page Electronics paper is a research reference by external authors. | [Folder](../%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)<br>[Full comparison (Korean source)](../docs/revision-diffs/references-%EC%97%B4%EB%9E%8C.md) |
+| [Initial manuscript · Unnumbered original English guide](docs/revisions/initial.md) · [한국어](../docs/revisions/initial.md) | The initial manuscript connects filter/binarization quality with dynamic ROI alignment and gap-length measurement. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/initial.diff) |
+| [Final manuscript · HWP/PDF stage English guide](docs/revisions/final.md) · [한국어](../docs/revisions/final.md) | This stage retains the initial design while revising acknowledgments and support statements in the final HWP. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/final.diff) |
+| [Illustrated final · HWPX stage English guide](docs/revisions/illustrated.md) · [한국어](../docs/revisions/illustrated.md) | <a id="layout18-table-4-row-3-field-1"></a>This stage organizes the final HWPX, including images, text, affiliations, and acknowledgments, and its corresponding 12-page PDF.<br>Both manuscripts remain local; the public guide provides the research description and writing/publication status. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison](../docs/revision-diffs/illustrated.diff) |
+| [Binarization notes and external reference English guide](docs/revisions/references.md) · [한국어](../docs/revisions/references.md) | <a id="layout18-table-4-row-4-field-1"></a>The 84-page Binarization notes collect concepts and Python examples for thresholds, filters, ROI, and projection. The 21-page Electronics paper is a research reference by external authors. | [Folder](../%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)<br>[Full comparison (Korean source)](../docs/revision-diffs/references-%EC%97%B4%EB%9E%8C.md) |
 
 <a id="-프로젝트-소개"></a>
 

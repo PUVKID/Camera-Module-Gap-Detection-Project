@@ -13,3 +13,10 @@
 A small rotation can move an edge outside a narrow search region.
 
 [Full project guide](../../README.md) · [Korean level 4](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
+
+## Manuscript materials at this level
+
+- [Initial manuscript · Binarization and gap measurement](../revisions/initial.md#user-content-reading-level-4)
+- [Final HWP/PDF stage · Editorial changes](../revisions/final.md#user-content-reading-level-4)
+- [Illustrated final · Measurement results and discrepancies](../revisions/illustrated.md#user-content-reading-level-4)
+- [References · Binarization notes and an external study](../revisions/references.md#user-content-reading-level-4)
