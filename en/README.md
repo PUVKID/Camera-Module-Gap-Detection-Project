@@ -181,9 +181,7 @@ Learning-based denoisers are described both as comparison targets and as future 
 
 ## Reading the research description
 
-1.
-
-Check the writing/publication status and public research description above.
+1. Check the writing/publication status and public research description above.
 2. Read the research question and method in the public description.
 3. Review reported values alongside limitations and future work. The unpublished manuscript body and editable originals are not public.
 
