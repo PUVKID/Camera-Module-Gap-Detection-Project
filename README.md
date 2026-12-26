@@ -54,7 +54,7 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a id="-연구-핵심"></a>
+<div id="-연구-핵심"></div>
 
 ## 연구 요약
 
@@ -79,9 +79,9 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
-<a id="-입력처리출력"></a>
+<div id="-입력처리출력"></div>
 
 ## 입력·처리·출력
 
@@ -94,7 +94,7 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 ---
 
-<a id="-논문과-최신-자료"></a>
+<div id="-논문과-최신-자료"></div>
 
 ## 논문과 최신 자료
 
@@ -106,7 +106,7 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 [자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
 
-<a id="️-차수별-프로젝트-안내"></a>
+<div id="️-차수별-프로젝트-안내"></div>
 
 ## 전체 차수
 
@@ -117,7 +117,7 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 | **[사진 포함 최종 · HWPX 단계](docs/revisions/illustrated.md)** · [English](en/docs/revisions/illustrated.md) | <a id="layout18-table-4-row-3-field-1"></a>사진·본문·소속·사사를 포함한 최종 HWPX와 같은 판의 12쪽 PDF를 정리한 단계입니다.<br>두 원고는 로컬에 보존하며, 공개 안내에서는 연구 설명과 작성·게재 상태를 확인합니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/revision-diffs/illustrated.diff) |
 | **[이진화 연구노트·외부 참고논문](docs/revisions/references.md)** · [English](en/docs/revisions/references.md) | <a id="layout18-table-4-row-4-field-1"></a>84 쪽 Binarization 연구노트는 임계값·필터·ROI·프로젝션 관련 개념과 Python 예시를 모은 자료입니다. 21 쪽 Electronics 논문은 외부 저자의 연구 참고 문헌입니다. | [폴더](%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)<br>[전체 비교](docs/revision-diffs/references-%EC%97%B4%EB%9E%8C.md) |
 
-<a id="-프로젝트-소개"></a>
+<div id="-프로젝트-소개"></div>
 
 ## 연구 방법
 
@@ -141,8 +141,8 @@ D --> E[ROI와 샘플 라인]
 E --> F[갭·누락·이상치·화질·시간 비교]
 ```
 
-<a name="structure"></a>
-<a id="-저장소-구성"></a>
+<div id="structure"></div>
+<div id="-저장소-구성"></div>
 
 ## 저장소 구성
 
@@ -156,7 +156,7 @@ E --> F[갭·누락·이상치·화질·시간 비교]
 
 - [작성·게재 상태](docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a id="-갭-측정과-필터-비교"></a>
+<div id="-갭-측정과-필터-비교"></div>
 
 ## 갭 측정과 필터 비교
 
@@ -172,8 +172,8 @@ ROI 그룹의 평균 차이와 표준편차 합으로 후보를 정렬하고 상
 
 PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 안정성을 보는 지표이므로 서로 대신 하지 않습니다. 학습 기반 denoiser는 비교 대상으로 서술한 부분과 향후 연구로 남긴 부분이 있어 실제 수행 범위를 구분해야 합니다.
 
-<a name="quick-start"></a>
-<a id="-원고-읽기"></a>
+<div id="quick-start"></div>
+<div id="-원고-읽기"></div>
 
 ## 원고 읽기
 
@@ -185,8 +185,8 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 
 동적 ROI 정렬과 이진화를 활용한 카메라 모듈 갭 측정 연구를 설명합니다. 미게재 원고 본문과 편집 원본은 로컬에 보존하며 공개하지 않습니다.
 
-<a name="data"></a>
-<a id="-자료-구성과-결과-해석"></a>
+<div id="data"></div>
+<div id="-자료-구성과-결과-해석"></div>
 
 ## 자료 구성과 결과 해석
 
@@ -208,7 +208,7 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 
 0.1266 s/image는 필터 처리 시간이며, 장비 입출력을 포함한 생산 라인 전체 지연은 별도 평가가 필요합니다.
 
-<a id="-문제-해결"></a>
+<div id="-문제-해결"></div>
 
 ## 문제 해결
 
@@ -218,7 +218,7 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 | **편집 가능한 원고가 필요합니다.** | HWPX 원본은 로컬에 보존하며 공개하지 않습니다. |
 | **처리시간 단위가 혼동됩니다.** | 일부 그래프 축 숫자와 본문의 초 단위가 달라 원고의 위치를 함께 확인해야 합니다. |
 
-<a id="-현재-첨부-문서"></a>
+<div id="-현재-첨부-문서"></div>
 
 ## 최신 문서와 변경 이력
 
@@ -236,7 +236,7 @@ PSNR·SSIM은 화질 유사도, 갭 편차·누락률·이상치율은 측정 �
 
 <a name="research-details"></a>
 
-<a id="-연구구현의-세부-흐름"></a>
+<div id="-연구구현의-세부-흐름"></div>
 
 ## 차수별 방법과 조건
 

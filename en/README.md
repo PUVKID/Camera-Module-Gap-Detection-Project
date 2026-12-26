@@ -79,7 +79,7 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 
 [Writing and publication status (Korean source)](../docs/%EB%85%BC%EB%AC%B8%EC%83%81%ED%83%9C.md)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a id="-입력처리출력"></a>
 
@@ -141,7 +141,7 @@ D --> E[ROIs and sample lines]
 E --> F[Compare gaps, misses, outliers, quality, and time]
 ```
 
-<a name="structure"></a>
+<div id="structure"></div>
 <a id="-저장소-구성"></a>
 
 ## Repository structure
@@ -176,7 +176,7 @@ PSNR/SSIM measure image similarity, whereas gap deviation, missing-detection rat
 
 Learning-based denoisers are described both as comparison targets and as future research, so distinguish what was actually performed.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 <a id="-원고-읽기"></a>
 
 ## Reading the research description
@@ -191,7 +191,7 @@ The public description covers camera-module gap measurement using dynamic ROI al
 
 The unpublished manuscript body and editable originals are retained locally and are not published.
 
-<a name="data"></a>
+<div id="data"></div>
 <a id="-자료-구성과-결과-해석"></a>
 
 ## Materials and interpretation
