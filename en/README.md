@@ -71,7 +71,7 @@ The 5-pixel criterion is an empirical setting chosen in the initial batch experi
 
 <div align="center">
 
-![Original research diagram](../%EC%9B%90%EA%B3%A0%EB%8B%A8%EA%B3%84/%EC%82%AC%EC%A7%84%20%ED%8F%AC%ED%95%A8%20%EC%B5%9C%EC%A2%85/%EA%B7%B8%EB%A6%BC/image2.png)
+![Gap measurement flow showing image alignment, preprocessing, binarization and one-dimensional projection of the region of interest](../%EC%9B%90%EA%B3%A0%EB%8B%A8%EA%B3%84/%EC%82%AC%EC%A7%84%20%ED%8F%AC%ED%95%A8%20%EC%B5%9C%EC%A2%85/%EA%B7%B8%EB%A6%BC/image2.png)
 
 </div>
 
