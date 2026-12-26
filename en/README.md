@@ -206,7 +206,7 @@ The unpublished manuscript body and editable originals are not public, and origi
 
 ### Reported results and limitations
 
-The abstract reports a 28.6% reduction in gap deviation, missing-detection rate 3.9 →1.2%, outlier rate 6.8 →2.5%, and PSNR 35.2dB·SSIM 0.94.
+The abstract reports a 28.6% reduction in gap deviation, missing-detection rate 3.9% → 1.2%, outlier rate 6.8% → 2.5%, and PSNR 35.2 dB·SSIM 0.94. The changes between the two rates quoted in the abstract are 2.7 percentage points for missed measurements and 4.3 percentage points for outliers. The reported 28.6% reduction in gap deviation is a separate result.
 
 The body describes both 546-image and approximately 1,000-image experiments.
 

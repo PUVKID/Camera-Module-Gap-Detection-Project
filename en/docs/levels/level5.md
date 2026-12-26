@@ -20,6 +20,8 @@ Keep pixel distances distinct from physical measurements unless calibration is a
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 
+The manuscript abstract reports a missed-measurement rate of 3.9% → 1.2% and an outlier rate of 6.8% → 2.5%. The changes between the two rates quoted in the abstract are 2.7 percentage points for missed measurements and 4.3 percentage points for outliers. The reported 28.6% reduction in gap deviation is a separate result.
+
 ## Manuscript materials at this level
 
 - [Initial manuscript · Binarization and gap measurement](../revisions/initial.md#user-content-reading-level-5)

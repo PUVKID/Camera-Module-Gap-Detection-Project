@@ -26,6 +26,8 @@ The task is to measure the gap between parts of a camera module in an image.
 
 </div>
 
+The manuscript abstract reports a missed-measurement rate of 3.9% → 1.2% and an outlier rate of 6.8% → 2.5%. The changes between the two rates quoted in the abstract are 2.7 percentage points for missed measurements and 4.3 percentage points for outliers. The reported 28.6% reduction in gap deviation is a separate result.
+
 ## Manuscript materials at this level
 
 - [Initial manuscript · Binarization and gap measurement](../revisions/initial.md#user-content-reading-level-1)

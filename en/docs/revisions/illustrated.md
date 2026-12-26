@@ -33,6 +33,8 @@ Follow the figures through alignment, filtering, binarization and the projection
 | Outlier rate | 6.8% → 2.5% |
 | Image similarity | PSNR 35.2 dB and SSIM 0.94 |
 
+The changes between the two rates quoted in the abstract are 2.7 percentage points for missed measurements and 4.3 percentage points for outliers. The reported 28.6% reduction in gap deviation is a separate result.
+
 [Same level in Korean](../../../docs/revisions/illustrated.md#user-content-reading-level-3) · [Previous manuscript stage](final.md#user-content-reading-level-3) · [Related reading](references.md#user-content-reading-level-3)
 
 <div id="reading-level-4"></div>
