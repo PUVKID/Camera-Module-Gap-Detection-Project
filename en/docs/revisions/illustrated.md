@@ -39,7 +39,7 @@ Follow the figures through alignment, filtering, binarization and the projection
 
 ## LEVEL 4 · Advanced
 
-PSNR and SSIM describe image quality/similarity. Gap variation, missing measurements and outliers address measurement stability. Compare them separately when selecting conditions.
+PSNR and SSIM describe image quality and similarity. The manuscript ranks sequential filter candidates by the sum of the mean difference and standard deviation for each ROI group, then retains the top 10%. That screening rule applies to the candidate comparison. Use gap variation, missing measurements and outliers to judge measurement stability.
 
 [Same level in Korean](../../../docs/revisions/illustrated.md#user-content-reading-level-4) · [Previous manuscript stage](final.md#user-content-reading-level-4) · [Related reading](references.md#user-content-reading-level-4)
 
