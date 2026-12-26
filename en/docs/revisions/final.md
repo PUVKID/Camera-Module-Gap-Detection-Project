@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ This stage retains the gap-measurement method while editing the final manuscript
 
 [Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-1) · [Previous manuscript stage](initial.md#user-content-reading-level-1) · [Next manuscript stage](illustrated.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ The study still aligns the module, filters and binarizes the ROI, and reads a pr
 
 [Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-2) · [Previous manuscript stage](initial.md#user-content-reading-level-2) · [Next manuscript stage](illustrated.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ Use the Korean stage summary and the preceding comparison to separate manuscript
 
 [Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-3) · [Previous manuscript stage](initial.md#user-content-reading-level-3) · [Next manuscript stage](illustrated.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ The archived differences include acknowledgments and support statements. The rec
 
 [Same level in Korean](../../../docs/revisions/final.md#user-content-reading-level-4) · [Previous manuscript stage](initial.md#user-content-reading-level-4) · [Next manuscript stage](illustrated.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 
