@@ -24,7 +24,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-1)
+[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-1) · [다음 · 최종 HWP 단계 · 사사와 원고 표현 정리](final.md#user-content-reading-level-1)
 
 <a id="semantic-alignment-level-1"></a>
 
@@ -62,7 +62,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-2)
+[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-2) · [다음 · 최종 HWP 단계 · 사사와 원고 표현 정리](final.md#user-content-reading-level-2)
 
 <a id="semantic-alignment-level-2"></a>
 
@@ -100,7 +100,7 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-3)
+[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-3) · [다음 · 최종 HWP 단계 · 사사와 원고 표현 정리](final.md#user-content-reading-level-3)
 
 <a id="semantic-alignment-level-3"></a>
 
@@ -138,7 +138,7 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-4)
+[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-4) · [다음 · 최종 HWP 단계 · 사사와 원고 표현 정리](final.md#user-content-reading-level-4)
 
 <a id="semantic-alignment-level-4"></a>
 
@@ -176,7 +176,7 @@ ROI와 샘플 X 좌표가 그 결과를 길이로 연결합니다. **단계마�
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-5)
+[English · same level](../../en/docs/revisions/initial.md#user-content-reading-level-5) · [다음 · 최종 HWP 단계 · 사사와 원고 표현 정리](final.md#user-content-reading-level-5)
 
 <a id="semantic-alignment-level-5"></a>
 
