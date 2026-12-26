@@ -12,7 +12,7 @@
 
 | Question | Relevant evidence |
 | --- | --- |
-| Did the filtered image stay similar to the comparison image? | PSNR and SSIM describe image quality or similarity. |
+| Did the filtered image stay similar to the comparison image? | PSNR is based on pixel-value error against a reference image, and SSIM compares luminance, contrast and structure. |
 | Is the gap length stable? | Compare variation, missing measurements and outliers in the measured regions. |
 | Can a different filter change the length? | A changed boundary after binarization can shift the sampled edge. |
 | Can a registration change affect the result? | Misalignment changes where regions and sampling positions fall. |

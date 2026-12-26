@@ -172,7 +172,7 @@ Measurement stability and computational cost are compared for combinations such 
 
 The manuscript also describes ranking candidates by the sum of ROI-group mean differences and standard deviations, then selecting the top 10% filter group.
 
-PSNR/SSIM measure image similarity, whereas gap deviation, missing-detection rate, and outlier rate assess measurement stability; they are not interchangeable.
+PSNR expresses pixel-value error relative to a reference image on a decibel scale. Under the same conditions, higher values mean less pixel error. SSIM compares luminance, contrast and structure and approaches 1 as images become more similar. Gap deviation describes the variability of the measured gap. Interpret missing-detection and outlier rates alongside their denominators and decision rules.
 
 Learning-based denoisers are described both as comparison targets and as future research, so distinguish what was actually performed.
 

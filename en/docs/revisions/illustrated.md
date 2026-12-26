@@ -41,7 +41,7 @@ The changes between the two rates quoted in the abstract are 2.7 percentage poin
 
 ## LEVEL 4 · Advanced
 
-PSNR and SSIM describe image quality and similarity. The manuscript ranks sequential filter candidates by the sum of the mean difference and standard deviation for each ROI group, then retains the top 10%. That screening rule applies to the candidate comparison. Use gap variation, missing measurements and outliers to judge measurement stability.
+PSNR is based on pixel-value errors against a reference image, while SSIM compares luminance, contrast and structure. The manuscript ranks sequential filter candidates by the sum of the mean difference and standard deviation for each ROI group, then retains the top 10%. That screening rule applies to the candidate comparison. Use gap variation, missing measurements and outliers to judge measurement stability.
 
 [Same level in Korean](../../../docs/revisions/illustrated.md#user-content-reading-level-4) · [Previous manuscript stage](final.md#user-content-reading-level-4) · [Related reading](references.md#user-content-reading-level-4)
 
