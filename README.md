@@ -104,7 +104,7 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 | **이진화·필터·ROI 연구노트** | [PDF 다운로드](%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/Binarization_%EC%97%B0%EA%B5%AC%EB%85%B8%ED%8A%B8.pdf) |
 | **외부 참고논문 · Electronics** | [PDF 다운로드](%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/electronics-14-03455.pdf) |
 
-[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
+[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 <div id="️-차수별-프로젝트-안내"></div>
 

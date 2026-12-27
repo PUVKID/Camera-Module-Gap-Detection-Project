@@ -104,7 +104,7 @@ The initial batch used two 5-pixel settings: a minimum length for a black-pixel 
 | **Binarization, filter, and ROI research notes** | [Download PDF](../%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/Binarization_%EC%97%B0%EA%B5%AC%EB%85%B8%ED%8A%B8.pdf) |
 | **External reference paper · Electronics** | [Download PDF](../%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C/electronics-14-03455.pdf) |
 
-[Material descriptions (Korean source)](../docs/PAPERS.md) · [Manuscript stages and change history (Korean)](../docs/REVISION_INDEX.md)
+[Material descriptions (Korean source)](../docs/PAPERS.md) · [Manuscript stages and change history (Korean)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
 
