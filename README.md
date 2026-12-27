@@ -132,7 +132,7 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 | **필터 비교** | 공간·주파수·비국소 필터와 순차 조합을 비교합니다. |
 | **품질·비용 분석** | 갭 편차·누락률·이상치율·PSNR·SSIM·처리 시간을 설명합니다. |
 
-![흐름도 · 제조 부품 영상 → 키포인트 기반 회전·이동 정렬 → 전처리 필터 → 전역·적응형·영역별 이진화 → ROI와 샘플 라인 → 갭·누락·이상치·화질·시간 비교](docs/images/portfolio-flow/127f9e8b61b63421.png)
+![흐름도 구성 요소: 제조 부품 영상, 키포인트 기반 회전·이동 정렬, 전처리 필터, 전역·적응형·영역별 이진화, ROI와 샘플 라인, 갭·누락·이상치·화질·시간 비교](docs/images/portfolio-flow/127f9e8b61b63421.png)
 
 <details>
 <summary>Mermaid 원문</summary>
