@@ -132,6 +132,11 @@ The manuscript studies dynamic ROI alignment and binarization-based gap measurem
 | **Filter comparison** | Compare spatial, frequency-domain, and non-local filters and sequential combinations. |
 | **Quality and cost** | Discuss gap deviation, missing-detection rate, outlier rate, PSNR, SSIM, and processing time. |
 
+![Flow diagram · Manufactured-component images → Keypoint-based rotation and translation alignment → Preprocessing filters → Global, adaptive, and regional binarization → ROIs and sample lines → Compare gaps, misses, outliers, quality, and time](../docs/images/portfolio-flow/47b2deb530eceae7.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
 A[Manufactured-component images] --> B[Keypoint-based rotation and translation alignment]
@@ -140,6 +145,8 @@ C --> D[Global, adaptive, and regional binarization]
 D --> E[ROIs and sample lines]
 E --> F[Compare gaps, misses, outliers, quality, and time]
 ```
+
+</details>
 
 <div id="structure"></div>
 <a id="-저장소-구성"></a>
