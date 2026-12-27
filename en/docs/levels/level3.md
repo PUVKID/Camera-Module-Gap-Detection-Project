@@ -12,7 +12,7 @@
 
 1. Identify the stage and figure or table that reported the value. The illustrated PDF and editable HWPX are one manuscript stage.
 2. Follow the alignment, filtering, binarization and projection figures in order.
-3. Record the region and sample positions, then separate the length from missing measurements or outliers.
+3. Record the region, sample positions, and length in pixels. Keep missing readings and outliers separate. Conversion to a physical length requires calibration for that imaging setup.
 4. If you compare times, retain the manuscript's timing unit and scope. A filter time is different from the latency of an entire inspection line.
 
 The linked guide records differences between figures and text where the manuscript is inconsistent.

@@ -16,7 +16,7 @@ The illustrated version shows the measurement path from keypoints to the gap bou
 
 ## LEVEL 2 · Explorer
 
-The manuscript describes six ROIs and six sample X positions per ROI. It distinguishes missing measurements, outliers and variation in measured length.
+The manuscript describes six ROIs and six sample X positions per ROI. A black-pixel group has a minimum length of five pixels, while the merge rule joins groups separated by at most five pixels. It distinguishes missing measurements, outliers and variation in measured length.
 
 [Same level in Korean](../../../docs/revisions/illustrated.md#user-content-reading-level-2) · [Previous manuscript stage](final.md#user-content-reading-level-2) · [Related reading](references.md#user-content-reading-level-2)
 

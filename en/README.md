@@ -60,9 +60,9 @@ Gap Detection for Compact Camera Modules Based on Dynamic ROI Alignment and Opti
 
 The manuscript compares camera-module gaps through alignment, preprocessing, binarization, and ROI measurement.
 
-The 5-pixel criterion is an empirical setting chosen in the initial batch experiment. Validation of environment-adaptive criteria remains future work.
+The initial batch used two 5-pixel settings: a minimum length for a black-pixel group and a maximum separation for merging groups. The two rules apply to different quantities and need validation under other imaging conditions.
 
-- In gap measurement using regions of interest and scan lines, image-quality metrics and actual gap errors serve different purposes.
+- In gap measurement using regions of interest and scan lines, image-quality metrics describe the image. Variation and missing readings describe the pixel-based gap measurement, and physical lengths require calibration for the imaging setup.
 - The initial batch used the 5-pixel criterion. Filter-processing time is compared; full production-line latency evaluation and learning-based methods remain future work.
 
 **Materials:** [Final manuscript (Korean source)](../docs/versions/final-paper.md) · [Complete history (Korean source)](../docs/VERSIONS.md)
